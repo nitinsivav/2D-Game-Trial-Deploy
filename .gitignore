@@ -9,6 +9,8 @@ robot-factory-sneak/
 !.env.example
 node_modules/
 .vercel/
+.vscode/
+.idea/
 
 # Generated and temporary files
 coverage/
@@ -16,5 +18,8 @@ test-results/
 playwright-report/
 *.log
 *.tmp
+*.swp
+*~
 .DS_Store
-.gitignote
+Thumbs.db
+*.zip

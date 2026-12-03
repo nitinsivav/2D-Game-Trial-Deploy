@@ -12,9 +12,19 @@ python3 -m http.server 8000
 
 Open `http://localhost:8000`.
 
-## Configure game links
+## Launch games locally
 
-Edit the `url` values in [games.js](games.js). A game whose URL starts with `REPLACE_` automatically renders a disabled **Coming Soon** button. No URLs are invented by the launcher.
+The included launcher paths point at the local, independently managed game folders:
+
+- `./metro-manager/index.html`
+- `./geode-monometer/index.html`
+- `./robot-factory-sneak/index.html`
+
+Running the static server from this parent directory lets every **Play Game** link open its respective game in a new browser tab. The game folders remain separate Git repositories and are ignored by the parent launcher repository.
+
+## Configure game links for production
+
+Before production deployment, replace the local `url` values in [games.js](games.js) with each independently deployed game URL. A game whose URL starts with `REPLACE_` automatically renders a disabled **Coming Soon** button. No URLs are invented by the launcher.
 
 ## Add a game
 
@@ -22,4 +32,4 @@ Add another object to the exported `games` array. The cards and collection stati
 
 ## Deploy to Vercel
 
-This is a static site with no build step or dependencies. Import the parent repository into Vercel and deploy the repository root. The nested game directories are excluded by `.gitignore`; deployed game URLs remain independent.
+This is a static site with no build step or dependencies. Import the parent repository into Vercel and deploy the repository root. The nested game directories are excluded by `.gitignore`; use independently deployed production URLs in `games.js` before publishing.
