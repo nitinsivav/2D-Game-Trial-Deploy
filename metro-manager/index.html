@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-arcade-url="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Metro Manager</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <button class="back-to-arcade" type="button" data-arcade-back>
+          ← Back to Arcade
+        </button>
+        <div>
+          <p class="eyebrow">NETWORK CONTROL</p>
+          <h1>Metro Manager</h1>
+        </div>
+        <div class="level-pill" aria-label="Current level">
+          Level <span id="level">1</span>
+        </div>
+      </header>
+      <section class="hud" aria-label="Game status">
+        <div>
+          <span>Passengers served</span><strong id="served">0 / 40</strong>
+        </div>
+        <div>
+          <span>Time remaining</span><strong id="time">02:00</strong>
+        </div>
+        <div>
+          <span>Tracks available</span><strong id="tracks">5</strong>
+        </div>
+        <div>
+          <span>Network</span><strong id="network-status">1 / 4 connected</strong>
+        </div>
+        <div>
+          <span>Active trains</span><strong id="train-count">1</strong>
+        </div>
+        <div>
+          <span>Congestion</span><strong id="congestion">Clear</strong>
+        </div>
+      </section>
+      <section class="game-card" aria-label="Metro map and controls">
+        <div
+          id="result"
+          class="result"
+          hidden
+          role="dialog"
+          aria-live="assertive"
+        ></div>
+        <canvas
+          id="game-canvas"
+          aria-label="Interactive metro network map. Select two stations to build a track."
+          tabindex="0"
+        ></canvas>
+        <p id="objective">Connect every station and deliver 40 passengers.</p>
+        <p id="guide">
+          Start service, then click one station and a second station to build a
+          track. Press Escape to cancel a selection.
+        </p>
+        <div class="controls">
+          <button id="start" type="button">Start service</button>
+          <button id="pause" type="button" aria-label="Pause game">
+            Pause
+          </button>
+          <button id="restart" type="button" aria-label="Restart level">
+            Restart
+          </button>
+          <button id="bridge" type="button" hidden aria-label="Toggle bridge">
+            Bridge: open
+          </button>
+        </div>
+        <p id="status" role="status" aria-live="polite">
+          Select a station to begin building your network.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="js/game.js"></script>
+    <script type="module" src="js/arcade-navigation.js"></script>
+  </body>
+</html>

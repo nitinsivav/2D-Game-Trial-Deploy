@@ -1,0 +1,37 @@
+export const levels = [
+  {
+    name: "First Departure",
+    target: 40,
+    time: 120,
+    extra: 5,
+    capacity: 12,
+    demand: 2,
+    stations: [
+      ["oak", "Oak", 160, 150],
+      ["central", "Central", 430, 250],
+      ["harbor", "Harbor", 740, 150],
+      ["park", "Park", 680, 410],
+    ],
+    initial: [0, 1],
+  },
+  {
+    name: "Rush Hour",
+    target: 80,
+    time: 150,
+    extra: 6,
+    capacity: 12,
+    demand: 1.5,
+    river: 480,
+    bridges: ["central", "crossing"],
+    maintenance: { warningAt: 20, closeAt: 30, reopenAt: 38 },
+    stations: [
+      ["west", "West", 130, 130],
+      ["market", "Market", 270, 370],
+      ["central", "Central", 430, 220],
+      ["crossing", "Bridge", 530, 280],
+      ["east", "East", 730, 130],
+      ["south", "South", 760, 420],
+    ],
+    initial: [0, 1],
+  },
+];
