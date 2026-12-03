@@ -1,25 +1,25 @@
-# Independently managed game repositories
-metro-manager/
-geode-monometer/
-robot-factory-sneak/
+# Dependencies
+node_modules/
 
-# Local tooling and secrets
+# Vercel
+.vercel/
+
+# Environment variables
 .env
 .env.*
 !.env.example
-node_modules/
-.vercel/
+
+# Editor files
 .vscode/
 .idea/
 
-# Generated and temporary files
+# Temporary files
+*.log
+*.tmp
+*.zip
+.DS_Store
+
+# Test artifacts
 coverage/
 test-results/
 playwright-report/
-*.log
-*.tmp
-*.swp
-*~
-.DS_Store
-Thumbs.db
-*.zip
