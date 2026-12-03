@@ -30,7 +30,7 @@ function playable(url) {
 
 function card(game) {
   const launch = playable(game.url)
-    ? `<a class="play-button" href="${game.url}" target="_blank" rel="noopener noreferrer">Play Game <span aria-hidden="true">↗</span></a>`
+    ? `<a class="play-button" href="${game.url}">Play Game <span aria-hidden="true">→</span></a>`
     : `<button class="play-button" type="button" disabled aria-disabled="true">Coming Soon</button>`;
 
   return `

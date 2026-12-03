@@ -26,6 +26,8 @@ Running the static server from this parent directory lets every **Play Game** li
 
 Before production deployment, replace the local `url` values in [games.js](games.js) with each independently deployed game URL. A game whose URL starts with `REPLACE_` automatically renders a disabled **Coming Soon** button. No URLs are invented by the launcher.
 
+Each game has a local return path of `../index.html`. To configure its production return route, set the game document's `data-arcade-url` attribute to the deployed Arcade URL, for example `<html data-arcade-url="https://your-arcade-domain.example">`. No production URL is included by default.
+
 ## Add a game
 
 Add another object to the exported `games` array. The cards and collection statistics are generated dynamically. For a custom visual, add an SVG entry in the `artwork` map in `app.js` and use its key as `illustration`.
