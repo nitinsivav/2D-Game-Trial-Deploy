@@ -1,0 +1,94 @@
+:root {
+  --night: #101820;
+  --slate: #26343e;
+  --blue: #78a9b5;
+  --amber: #e8c88b;
+  --mint: #72d9bb;
+  --coral: #ed796d;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--amber);
+  font: 16px system-ui;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 1rem;
+}
+header,
+#hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.back-to-arcade {
+  background: var(--mint);
+  color: var(--night);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+#hud span,
+#stage {
+  background: var(--slate);
+  border: 1px solid #78a9b555;
+  padding: 0.7rem;
+  border-radius: 0.6rem;
+}
+#hud {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 1rem 0;
+  gap: 0.5rem;
+}
+canvas {
+  display: block;
+  width: 100%;
+  border: 2px solid var(--blue);
+  border-radius: 0.5rem;
+  touch-action: none;
+}
+#stage {
+  position: relative;
+  padding: 0.5rem;
+}
+#overlay {
+  position: absolute;
+  z-index: 2;
+  inset: 25% 25%;
+  padding: 1rem;
+  text-align: center;
+  background: #101820ee;
+  border: 1px solid var(--amber);
+  border-radius: 0.6rem;
+}
+button {
+  background: var(--amber);
+  color: var(--night);
+  border: 0;
+  border-radius: 0.4rem;
+  padding: 0.6rem 1rem;
+  font: 700 1rem system-ui;
+}
+button:focus-visible {
+  outline: 3px solid var(--mint);
+}
+#status {
+  color: var(--mint);
+}
+#detect {
+  color: var(--coral);
+}
+@media (max-width: 600px) {
+  #hud {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #overlay {
+    inset: 15% 8%;
+  }
+}

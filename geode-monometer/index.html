@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-arcade-url="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Geode Manometer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <button class="back-to-arcade" type="button" data-arcade-back>
+          ← Back to Arcade
+        </button>
+        <div>
+          <p>CRYSTAL PRESSURE LAB</p>
+          <h1>Geode Manometer</h1>
+        </div>
+        <strong>Level <span id="level">1</span></strong>
+      </header>
+      <section class="hud" aria-label="Pressure status">
+        <div>Tank A<strong id="pressure-a">80</strong></div>
+        <div>Tank B<strong id="pressure-b">30</strong></div>
+        <div>Difference<strong id="difference">50</strong></div>
+        <div>Time<strong id="time">01:30</strong></div>
+        <div>Balance<strong id="balance">0%</strong></div>
+      </section>
+      <section class="panel">
+        <div id="result" role="dialog" aria-live="assertive" hidden></div>
+        <canvas
+          id="game-canvas"
+          tabindex="0"
+          aria-label="Geode chamber. Aim with mouse or arrows, launch with click or space."
+        ></canvas>
+        <p id="instructions">
+          Bank the orb off angled crystal bumpers before striking a valve.
+        </p>
+        <div class="controls">
+          <button id="start">Start</button><button id="pause">Pause</button
+          ><button id="restart">Restart</button>
+        </div>
+        <p id="status" role="status" aria-live="polite">
+          Press Start to begin.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="js/game.js"></script>
+    <script type="module" src="js/arcade-navigation.js"></script>
+  </body>
+</html>

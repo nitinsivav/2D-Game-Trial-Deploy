@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-arcade-url="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Robot Factory Sneak</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <button class="back-to-arcade" type="button" data-arcade-back>
+          ← Back to Arcade
+        </button>
+        <h1>Robot Factory Sneak</h1>
+        <b id="level">Assembly Floor</b>
+      </header>
+      <section id="hud">
+        <span>Parts <b id="parts">0/4</b></span
+        ><span>Score <b id="score">0</b></span
+        ><span>Time <b id="timer">00:00</b></span
+        ><span>Detection <b id="detect">SAFE</b></span>
+      </section>
+      <section id="stage">
+        <div id="overlay">
+          <h2>Factory shift</h2>
+          <p>
+            Move with WASD or arrows. Collect every gear, hide from red scanner
+            cones, then reach the exit.
+          </p>
+          <button id="start">Start</button>
+        </div>
+        <canvas
+          id="game"
+          tabindex="0"
+          aria-label="Factory stealth game"
+        ></canvas>
+      </section>
+      <p id="objective">Collect machine parts and reach the exit.</p>
+      <div>
+        <button id="pause">Pause</button><button id="restart">Restart</button>
+      </div>
+      <p id="status" role="status">Ready.</p>
+    </main>
+    <script type="module" src="js/game.js"></script>
+    <script type="module" src="js/arcade-navigation.js"></script>
+  </body>
+</html>
