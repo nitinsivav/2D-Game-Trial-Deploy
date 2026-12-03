@@ -1,0 +1,20 @@
+# Independently managed game repositories
+metro-manager/
+geode-monometer/
+robot-factory-sneak/
+
+# Local tooling and secrets
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+
+# Generated and temporary files
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tmp
+.DS_Store
+.gitignote

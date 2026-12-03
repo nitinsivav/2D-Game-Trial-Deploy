@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="The Arcade — three hand-built 2D games." />
+    <title>The Arcade — 2D Game Collection</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="The Arcade home">
+        <svg viewBox="0 0 42 42" aria-hidden="true"><path d="M6 28 21 5l15 23-15 9z" /><path d="m21 5 7 23-7 9-7-9z" /></svg>
+        <span>The Arcade</span>
+      </a>
+      <a class="header-link" href="#collection">Explore collection <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="kicker">Independent 2D games</p>
+        <h1 id="hero-title">The Arcade<span class="hero-dot">.</span></h1>
+        <p class="hero-copy">Three worlds. Three challenges.<br />Choose your game.</p>
+        <div class="hero-line" aria-hidden="true"><span></span><span></span><span></span></div>
+      </section>
+
+      <section class="stats" aria-label="Collection statistics">
+        <div><strong id="game-count">3</strong><span>Games</span></div>
+        <div><strong id="level-count">6</strong><span>Playable levels</span></div>
+        <div><strong id="experience-count">3</strong><span>Experiences</span></div>
+      </section>
+
+      <section class="collection" id="collection" aria-labelledby="collection-title">
+        <div class="section-heading"><p class="kicker">The collection</p><h2 id="collection-title">Pick your challenge</h2></div>
+        <div class="game-grid" id="game-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Created for the 2D game development world record event.</p>
+      <p>Built with vanilla HTML, CSS &amp; JavaScript.</p>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
